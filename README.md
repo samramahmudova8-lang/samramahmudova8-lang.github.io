@@ -1,14 +1,17 @@
 # Samra Mahmudova — Personal Portfolio
 
-A responsive, four-page portfolio for Samra Mahmudova, an Information Systems student. The visual identity pairs warm ivory, charcoal, editorial serif typography, and a restrained burgundy accent.
+A responsive, four-page portfolio for Samra Mahmudova, a Computer Science student at ADA University. The visual identity pairs warm ivory, charcoal, editorial serif typography, and a restrained burgundy accent.
 
 ## Features
 
-- Separate Home, About, Projects, and Contact pages with shared navigation and styling.
+- Separate Home, About, Projects, Contact, and Samra Quest pages with shared navigation and styling.
 - Responsive mobile navigation, keyboard support, skip links, and reduced-motion handling.
 - Scroll-triggered reveals, an interactive learning timeline, and expandable project case studies.
 - Project video thumbnails and embedded YouTube players, with links to the original videos.
-- Explicit editable placeholders for personal details, skills, achievements, and contact links that were not provided.
+- A “Currently Learning” section that distinguishes Samra’s degree subject from areas of interest.
+- Instagram and GitHub profile links as the contact methods.
+- The Samra Quest: a five-level browser game with avatars, accessible controls, local progress saving, points, and achievements.
+- Optional sound effects made with the browser’s Web Audio API; no music files or external game services are required.
 - No framework, package manager, or build step required.
 
 ## Project videos
@@ -35,24 +38,29 @@ Descriptions are intentionally limited to what is supported by each video's publ
 ├── about.html
 ├── projects.html
 ├── contact.html
+├── game.html
 ├── README.md
 ├── assets/
 │   └── favicon.svg
 ├── css/
-│   └── style.css
+│   ├── style.css
+│   └── game.css
 └── js/
-    └── main.js
+    ├── main.js
+    └── game.js
 ```
 
 ## Run locally
 
-Open `index.html` directly in a browser, or start a simple static server from this folder:
+Open `index.html` or `game.html` directly in a browser, or start a simple static server from this folder:
 
 ```sh
 python -m http.server 8000
 ```
 
 Then visit `http://localhost:8000`.
+
+The game saves its progress in the browser’s local storage. Use **Restart** in the game to begin a new adventure and clear the saved game progress.
 
 ## Deploy with GitHub Pages
 
@@ -64,7 +72,4 @@ Then visit `http://localhost:8000`.
 
 ## Personalize before sharing
 
-- Replace bracketed placeholders in `about.html` and `contact.html`.
-- Add only skills, milestones, and achievement badges that you can substantiate.
-- Add your own GitHub/social profile links in the footer and contact page.
 - Optional: revise project descriptions after verifying any additional details in the original videos.
