@@ -4,13 +4,13 @@ A responsive, four-page portfolio for Samra Mahmudova, a Computer Science studen
 
 ## Features
 
-- Separate Home, About, Projects, Contact, and Samra Quest pages with shared navigation and styling.
+- Separate Home, About, Projects, Contact, and Samra’s Secret World pages with shared navigation and styling.
 - Responsive mobile navigation, keyboard support, skip links, and reduced-motion handling.
 - Scroll-triggered reveals, an interactive learning timeline, and expandable project case studies.
 - Project video thumbnails and embedded YouTube players, with links to the original videos.
 - A “Currently Learning” section that distinguishes Samra’s degree subject from areas of interest.
 - Instagram and GitHub profile links as the contact methods.
-- The Samra Quest: a five-level browser game with avatars, accessible controls, local progress saving, points, and achievements.
+- Samra’s Secret World: a six-stage personal adventure with eight mystery boxes, hidden-object search, a freely arranged scrapbook, a visual count-the-clues code lock, a fictional-budget shopping challenge, and a final clue-dial treasure lock. Points, stage progress, clues, opened boxes, sticker placements, and earned badges persist in local storage. Visitors can skip straight to Samra’s complete profile without changing saved progress.
 - Optional sound effects made with the browser’s Web Audio API; no music files or external game services are required.
 - No framework, package manager, or build step required.
 
@@ -60,7 +60,7 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-The game saves its progress in the browser’s local storage. Use **Restart** in the game to begin a new adventure and clear the saved game progress.
+The game saves its progress in the browser’s local storage. **Skip Game** opens the full profile without changing saved progress. **Back to Game** returns to the adventure, and **Play Again** resumes saved progress or offers a fresh run after completion. Use **Reset Progress** and confirm to clear the saved game.
 
 ## Deploy with GitHub Pages
 

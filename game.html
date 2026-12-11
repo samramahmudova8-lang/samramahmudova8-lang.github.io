@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f1e9">
-  <meta name="description" content="Take a little break and enter Samra Mahmudova's world with The Samra Quest, a five-level curiosity adventure.">
-  <title>The Samra Quest — Samra Mahmudova</title>
+  <meta name="description" content="Explore Samra Mahmudova’s Secret World through six playful stages, personal clues, and interactive puzzles.">
+  <title>Samra’s Secret World — Samra Mahmudova</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/game.css">
@@ -29,9 +29,9 @@
   <main id="main" class="quest-main page-gutter">
     <header class="quest-masthead">
       <div>
-        <p class="eyebrow"><span class="eyebrow-dot"></span> A SMALL WORLD MADE WITH CURIOSITY</p>
-        <h1>THE SAMRA <em>QUEST</em></h1>
-        <p class="quest-tagline">Your little world of curiosity, creativity &amp; discovery.</p>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> A PERSONAL DISCOVERY ADVENTURE</p>
+        <h1>SAMRA’S<br><em>SECRET WORLD</em></h1>
+        <p class="quest-tagline">A little adventure. A few secrets. Lots of surprises.</p>
       </div>
       <button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="true" aria-label="Sound on">
         <span class="sound-icon" aria-hidden="true">♫</span><span id="sound-label">Sound on</span>
@@ -41,8 +41,8 @@
     <section class="quest-screen intro-screen" id="intro-screen" aria-labelledby="intro-title">
       <div class="intro-copy">
         <p class="eyebrow">YOUR STORY STARTS HERE</p>
-        <h2 id="intro-title">Welcome to Samra’s<br><em>little universe!</em></h2>
-        <p class="intro-description">Every little challenge brings you closer to discovering something new.</p>
+        <h2 id="intro-title">Ready to open<br><em>Samra’s story?</em></h2>
+        <p class="intro-description">Follow a six-stage storybook map, open all eight mystery boxes, find hidden keepsakes, and gather clues about Samra along the way.</p>
         <div class="avatar-picker">
           <p class="eyebrow">CHOOSE YOUR LITTLE EXPLORER</p>
           <div class="avatar-options" role="group" aria-label="Choose an avatar">
@@ -61,7 +61,8 @@
           </div>
         </div>
         <div class="intro-actions">
-          <button class="quest-button button-primary" id="start-adventure" type="button">START ADVENTURE <span aria-hidden="true">↗</span></button>
+          <button class="quest-button button-primary" id="start-adventure" type="button">START EXPLORING <span aria-hidden="true">↗</span></button>
+          <button class="quest-button button-outline skip-game-button" id="skip-game" type="button">SKIP GAME <span aria-hidden="true">↗</span></button>
           <button class="restart-saved" id="start-fresh" type="button" hidden>Start a new adventure</button>
         </div>
         <p class="save-note" id="save-note" role="status"></p>
@@ -76,52 +77,144 @@
       </div>
     </section>
 
-    <section class="quest-screen adventure-screen" id="adventure-screen" aria-label="The Samra Quest game" hidden>
+    <section class="quest-screen profile-screen" id="profile-screen" aria-labelledby="profile-title" hidden>
+      <header class="profile-screen-header">
+        <p class="eyebrow">A LITTLE INTRODUCTION</p>
+        <h2 id="profile-title" tabindex="-1">GET TO KNOW <em>SAMRA</em></h2>
+      </header>
+      <div class="personal-profile-grid">
+        <article class="personal-profile-card">
+          <span class="profile-card-art" aria-hidden="true">✿</span>
+          <p class="eyebrow">ABOUT ME</p>
+          <p>Hi! I'm Samra Mahmudova. I'm a calm person who enjoys the little things in life.</p>
+        </article>
+        <article class="personal-profile-card">
+          <span class="profile-card-art" aria-hidden="true">📚</span>
+          <p class="eyebrow">EDUCATION</p>
+          <p>Computer Science student at ADA University.</p>
+        </article>
+        <article class="personal-profile-card">
+          <span class="profile-card-art" aria-hidden="true">♫</span>
+          <p class="eyebrow">MY HOBBY</p>
+          <p>Listening to music. My music taste? No particular limits — anything goes!</p>
+        </article>
+        <article class="personal-profile-card">
+          <span class="profile-card-art" aria-hidden="true">♡</span>
+          <p class="eyebrow">MY FAVORITE THINGS</p>
+          <ul class="profile-favorite-list">
+            <li><span aria-hidden="true">🍟</span> Food (especially McDonald's)</li>
+            <li><span aria-hidden="true">🛍️</span> Shopping</li>
+            <li><span aria-hidden="true">🪞</span> Looking at myself</li>
+          </ul>
+          <div class="profile-food-illustration" id="profile-food-illustration"></div>
+        </article>
+        <article class="personal-profile-card">
+          <span class="profile-card-art" aria-hidden="true">☻</span>
+          <p class="eyebrow">MY THREE MOODS</p>
+          <div class="profile-mood-list">
+            <span>🌷 Calm</span><span>😤 Angry</span><span>🍟 Hungry</span>
+          </div>
+        </article>
+        <article class="personal-profile-card">
+          <span class="profile-card-art" aria-hidden="true">⌑</span>
+          <p class="eyebrow">MY TECH INTEREST</p>
+          <p>Cybersecurity.</p>
+        </article>
+        <article class="personal-profile-card">
+          <span class="profile-card-art" aria-hidden="true">♡</span>
+          <p class="eyebrow">WHAT MAKES ME HAPPY?</p>
+          <p>Food and shopping. Sometimes happiness really is that simple.</p>
+        </article>
+        <article class="personal-profile-card">
+          <span class="profile-card-art" aria-hidden="true">✧</span>
+          <p class="eyebrow">MY MOTIVATION</p>
+          <p>My dreams motivate me to keep moving forward.</p>
+        </article>
+      </div>
+      <div class="profile-socials profile-screen-socials">
+        <a class="quest-button button-outline" href="https://instagram.com/ssamra8" target="_blank" rel="noopener noreferrer">INSTAGRAM <span aria-hidden="true">↗</span></a>
+        <a class="quest-button button-outline" href="https://github.com/samramahmudova8-lang" target="_blank" rel="noopener noreferrer">GITHUB <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="profile-screen-actions">
+        <button class="quest-button button-quiet" id="back-to-game" type="button">BACK TO GAME <span aria-hidden="true">↗</span></button>
+        <button class="quest-button button-primary" id="play-again" type="button">PLAY AGAIN <span aria-hidden="true">↻</span></button>
+      </div>
+    </section>
+
+    <section class="quest-screen adventure-screen" id="adventure-screen" aria-label="Samra’s Secret World adventure" hidden>
       <div class="quest-hud">
         <div class="hud-stats">
           <div class="hud-stat"><span class="eyebrow">YOUR POINTS</span><strong id="score-value">0</strong><span>points</span></div>
-          <div class="hud-stat"><span class="eyebrow">CURRENT LEVEL</span><strong id="level-value">01</strong><span id="level-title">The Magical Beginning</span></div>
-          <div class="hud-stat"><span class="eyebrow">STARS COLLECTED</span><strong id="stars-value">0 / 5</strong><span>little lights</span></div>
+          <div class="hud-stat"><span class="eyebrow">CURRENT STAGE</span><strong id="level-value">01</strong><span id="level-title">Mystery Box Challenge</span></div>
+          <div class="hud-stat"><span class="eyebrow">COLLECTED CLUES</span><strong id="clue-count">0</strong><span>Samra’s little secrets</span></div>
         </div>
-        <button class="quest-button button-quiet" id="pause-game" type="button" aria-label="Pause adventure"><span aria-hidden="true">Ⅱ</span> PAUSE</button>
-        <button class="quest-button button-quiet restart-button" id="restart-game" type="button">RESTART</button>
+        <div class="quest-hud-actions">
+          <button class="quest-button button-quiet" id="pause-game" type="button" aria-label="Pause adventure"><span aria-hidden="true">Ⅱ</span> PAUSE</button>
+          <button class="quest-button button-quiet restart-button" id="reset-progress" type="button">RESET PROGRESS</button>
+        </div>
       </div>
 
       <div class="quest-progress">
-        <div class="progress-label"><span>YOUR ADVENTURE</span><span id="progress-label">0 OF 5 LEVELS</span></div>
+        <div class="progress-label"><span>YOUR ADVENTURE</span><span id="progress-label">0 OF 6 STAGES</span></div>
         <div class="progress-track" id="progress-track" role="progressbar" aria-label="Adventure progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress-fill"></span></div>
       </div>
 
-      <nav class="level-navigation" id="level-navigation" aria-label="Choose an unlocked level"></nav>
       <div class="achievement-strip" id="achievement-strip" aria-label="Your achievements"></div>
 
-      <div class="quest-play-area">
-        <div class="game-stage" id="game-stage" tabindex="-1"></div>
-        <section class="pause-panel" id="pause-panel" aria-labelledby="pause-title" hidden>
-          <span class="pause-flower" aria-hidden="true">✿</span>
-          <p class="eyebrow">TAKE YOUR TIME</p>
-          <h2 id="pause-title">Your adventure<br><em>is taking a pause.</em></h2>
-          <p>Everything will be right here when you’re ready.</p>
-          <button class="quest-button button-primary" id="resume-game" type="button">RESUME ADVENTURE <span aria-hidden="true">↗</span></button>
+      <section class="adventure-map" id="map-screen" aria-labelledby="map-title">
+        <header class="map-heading">
+          <div><p class="eyebrow">YOUR STORYBOOK MAP</p><h2 id="map-title">Six little steps<br><em>to the secret world.</em></h2></div>
+          <span class="map-key" aria-hidden="true">✦</span>
+        </header>
+        <div class="stage-map" id="stage-map" aria-label="Six adventure stages"></div>
+        <section class="clue-journal" aria-labelledby="clue-journal-title">
+          <div class="clue-journal-heading"><div><p class="eyebrow">YOUR POCKET JOURNAL</p><h3 id="clue-journal-title">Collected clues</h3></div><span class="clue-journal-count" id="journal-clue-count">0 CLUES</span></div>
+          <div class="clue-list" id="clue-list"><p class="clue-empty">Your first little clue is waiting inside a mystery box.</p></div>
         </section>
-      </div>
+      </section>
+
+      <section class="stage-play-screen" id="stage-screen" aria-label="Current adventure stage" hidden>
+        <div class="stage-toolbar">
+          <button class="quest-button button-quiet" id="back-to-map" type="button"><span aria-hidden="true">←</span> BACK TO MAP</button>
+        </div>
+        <div class="stage-content" id="stage-content" tabindex="-1"></div>
+      </section>
+
+      <section class="pause-panel" id="pause-panel" aria-labelledby="pause-title" hidden>
+        <span class="pause-flower" aria-hidden="true">✿</span>
+        <p class="eyebrow">TAKE YOUR TIME</p>
+        <h2 id="pause-title">Your adventure<br><em>is taking a pause.</em></h2>
+        <p>Everything will be right here when you’re ready.</p>
+        <button class="quest-button button-primary" id="resume-game" type="button">RESUME ADVENTURE <span aria-hidden="true">↗</span></button>
+      </section>
       <p class="game-live-message sr-only" id="game-live-message" aria-live="polite" aria-atomic="true"></p>
     </section>
 
     <section class="quest-screen victory-screen" id="victory-screen" aria-labelledby="victory-title" hidden>
       <div class="victory-confetti" id="victory-confetti" aria-hidden="true"></div>
+      <div class="victory-floaters" aria-hidden="true"><span>♡</span><span>✦</span><span>✿</span><span>✧</span><span>♡</span></div>
       <div class="trophy-art" aria-hidden="true">
         <svg viewBox="0 0 180 190"><path d="M48 22h84v43q0 49-42 61Q48 114 48 65z" fill="#d5ae70" stroke="#9b7044" stroke-width="4"/><path d="M48 38H24v21q0 31 35 33m73-54h24v21q0 31-35 33" fill="none" stroke="#9b7044" stroke-width="9" stroke-linecap="round"/><path d="M82 126h16v26H82zM61 153h58v13H61z" fill="#a76b75" stroke="#762f3c" stroke-width="3"/><path d="m90 37 7 14 15 2-11 10 3 15-14-7-14 7 3-15-11-10 15-2z" fill="#fff5df"/><path d="M53 22h74" stroke="#fff1d2" stroke-width="6" stroke-linecap="round"/></svg>
         <span class="trophy-flower">✿</span><span class="trophy-star">✦</span>
       </div>
-      <p class="eyebrow">A LITTLE UNIVERSE, EXPLORED</p>
-      <h2 id="victory-title">YOU DID IT!</h2>
-      <p class="victory-quote">Every great journey begins with curiosity.</p>
-      <p class="victory-congrats">Congratulations, Explorer!</p>
+      <p class="eyebrow">THE FINAL TREASURE IS YOURS</p>
+      <h2 id="victory-title">YOU DISCOVERED<br>SAMRA’S SECRET WORLD!</h2>
+      <p class="victory-quote">A little adventure. A few secrets. Lots of surprises.</p>
+      <p class="victory-congrats">Every clue brought you a little closer.</p>
       <div class="victory-score"><span>YOUR ADVENTURE SCORE</span><strong id="victory-score">0</strong><span>points collected along the way</span></div>
       <div class="victory-achievements" id="victory-achievements"></div>
+      <section class="profile-reveal" aria-labelledby="profile-reveal-title">
+        <p class="eyebrow">EVERY LITTLE DETAIL, OPENED</p>
+        <h3 id="profile-reveal-title">GET TO KNOW SAMRA</h3>
+        <div class="mystery-box-grid profile-box-grid" id="profile-box-grid"></div>
+        <div class="profile-socials">
+          <a class="quest-button button-outline" href="https://instagram.com/ssamra8" target="_blank" rel="noopener noreferrer">INSTAGRAM <span aria-hidden="true">↗</span></a>
+          <a class="quest-button button-outline" href="https://github.com/samramahmudova8-lang" target="_blank" rel="noopener noreferrer">GITHUB <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
       <div class="victory-actions">
-        <button class="quest-button button-primary" id="replay-game" type="button">REPLAY <span aria-hidden="true">↻</span></button>
+        <button class="quest-button button-primary" id="replay-game" type="button">PLAY AGAIN <span aria-hidden="true">↻</span></button>
+        <button class="quest-button button-quiet" id="victory-back-to-map" type="button">BACK TO MAP <span aria-hidden="true">↗</span></button>
         <a class="quest-button button-outline" href="index.html">RETURN TO PORTFOLIO <span aria-hidden="true">↗</span></a>
       </div>
       <p class="game-signature">Made with curiosity by Samra Mahmudova.</p>
@@ -129,7 +222,7 @@
   </main>
 
   <footer class="site-footer page-gutter quest-footer">
-    <div class="footer-top"><div><a class="footer-name" href="index.html">SAMRA MAHMUDOVA</a><p>A tiny adventure for curious minds.</p></div><div class="footer-links"><a href="index.html">Portfolio home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div><a class="back-top" href="#top" aria-label="Back to top">↑</a></div>
+    <div class="footer-top"><div><a class="footer-name" href="index.html">SAMRA MAHMUDOVA</a><p>A little adventure, made personal.</p></div><div class="footer-links"><a href="index.html">Portfolio home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a></div><a class="back-top" href="#top" aria-label="Back to top">↑</a></div>
     <div class="footer-bottom"><span>© <span data-year>2026</span> SAMRA MAHMUDOVA</span><span>MADE WITH CURIOSITY · AND A LITTLE CSS</span></div>
   </footer>
 </body>
