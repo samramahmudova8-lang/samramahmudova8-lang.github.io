@@ -36,6 +36,10 @@ button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px soli
 .site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--wine); }
 .site-nav a:hover::after, .site-nav a[aria-current="page"]::after { transform: scaleX(1); }
 .site-nav .nav-contact { gap: 7px; color: var(--wine); }
+.repository-link { display: grid; width: 40px; height: 40px; flex: 0 0 auto; place-items: center; border: 1px solid transparent; border-radius: 50%; color: var(--wine); cursor: pointer; text-decoration: none; transition: transform .2s ease, border-color .2s ease, background .2s ease; }
+.repository-link img { display: block; width: 21px; height: 21px; }
+.repository-link:hover { transform: translateY(-2px) scale(1.05); border-color: #d7b7b0; background: #f7e9e5; }
+.repository-link:active { transform: translateY(0) scale(.97); }
 .nav-toggle { display: none; }
 
 .eyebrow { margin: 0; color: var(--muted); font-family: var(--mono); font-size: 9px; letter-spacing: .13em; line-height: 1.7; }
@@ -233,6 +237,7 @@ body.has-js .reveal.is-visible { opacity: 1; transform: translateY(0); }
   .nav-toggle span { display: block; width: 15px; height: 1px; background: var(--ink); transition: transform .2s ease; }
   .nav-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
   .nav-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+  .repository-link { width: 42px; height: 42px; }
   .site-nav { position: absolute; top: 69px; right: 0; left: 0; display: none; height: auto; flex-direction: column; align-items: stretch; gap: 0; padding: 10px var(--gutter) 18px; border-bottom: 1px solid var(--line); background: var(--paper); }
   .site-nav.is-open { display: flex; }
   .site-nav a { min-height: 46px; }

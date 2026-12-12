@@ -9,7 +9,7 @@ A responsive, four-page portfolio for Samra Mahmudova, a Computer Science studen
 - Scroll-triggered reveals, an interactive learning timeline, and expandable project case studies.
 - Project video thumbnails and embedded YouTube players, with links to the original videos.
 - A “Currently Learning” section that distinguishes Samra’s degree subject from areas of interest.
-- Instagram and GitHub profile links as the contact methods.
+- Instagram and GitHub profile links, plus a recognizable repository icon in every page header.
 - Samra’s Secret World: a five-level 2D adventure with an illustrated map, a movable explorer, eight mansion keepsakes, garden discoveries, a drag-and-rotate scrapbook, an environmental symbol lock, and a final clue-wheel treasure chamber. Keyboard, touch-pad, and click-to-walk controls are available. Points, unlocked levels, discoveries, scrapbook layout, clues, and earned badges save in local storage; older game saves are migrated without discarding collected progress. Visitors can skip straight to Samra’s complete profile without changing saved progress.
 - Optional sound effects made with the browser’s Web Audio API; no music files or external game services are required.
 - No framework, package manager, or build step required.
