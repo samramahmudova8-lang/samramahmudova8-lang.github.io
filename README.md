@@ -10,7 +10,7 @@ A responsive, four-page portfolio for Samra Mahmudova, a Computer Science studen
 - Project video thumbnails and embedded YouTube players, with links to the original videos.
 - A “Currently Learning” section that distinguishes Samra’s degree subject from areas of interest.
 - Instagram and GitHub profile links as the contact methods.
-- Samra’s Secret World: a six-stage personal adventure with eight mystery boxes, hidden-object search, a freely arranged scrapbook, a visual count-the-clues code lock, a fictional-budget shopping challenge, and a final clue-dial treasure lock. Points, stage progress, clues, opened boxes, sticker placements, and earned badges persist in local storage. Visitors can skip straight to Samra’s complete profile without changing saved progress.
+- Samra’s Secret World: a five-level 2D adventure with an illustrated map, a movable explorer, eight mansion keepsakes, garden discoveries, a drag-and-rotate scrapbook, an environmental symbol lock, and a final clue-wheel treasure chamber. Keyboard, touch-pad, and click-to-walk controls are available. Points, unlocked levels, discoveries, scrapbook layout, clues, and earned badges save in local storage; older game saves are migrated without discarding collected progress. Visitors can skip straight to Samra’s complete profile without changing saved progress.
 - Optional sound effects made with the browser’s Web Audio API; no music files or external game services are required.
 - No framework, package manager, or build step required.
 
@@ -44,7 +44,8 @@ Descriptions are intentionally limited to what is supported by each video's publ
 │   └── favicon.svg
 ├── css/
 │   ├── style.css
-│   └── game.css
+│   ├── game.css
+│   └── game-world.css
 └── js/
     ├── main.js
     └── game.js
@@ -60,7 +61,7 @@ python -m http.server 8000
 
 Then visit `http://localhost:8000`.
 
-The game saves its progress in the browser’s local storage. **Skip Game** opens the full profile without changing saved progress. **Back to Game** returns to the adventure, and **Play Again** resumes saved progress or offers a fresh run after completion. Use **Reset Progress** and confirm to clear the saved game.
+The game saves its progress in the browser’s local storage. Use **WASD** or the arrow keys to walk, the on-screen directional pad on touch devices, or click a keepsake to walk up and inspect it. **Skip Game** opens the full profile without changing saved progress. **Back to Game** returns to the adventure, and **Play Again** resumes saved progress or offers a fresh run after completion. Use **Reset Progress** and confirm to clear the saved game.
 
 ## Deploy with GitHub Pages
 
