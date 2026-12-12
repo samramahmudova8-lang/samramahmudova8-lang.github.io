@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f1e9">
-  <meta name="description" content="Explore Samra Mahmudova’s Secret World through six playful stages, personal clues, and interactive puzzles.">
+  <meta name="description" content="Explore Samra Mahmudova’s Secret World through five illustrated adventure levels.">
   <title>Samra’s Secret World — Samra Mahmudova</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/game-world.css">
   <script src="js/main.js" defer></script>
   <script src="js/game.js" defer></script>
 </head>
@@ -42,7 +43,7 @@
       <div class="intro-copy">
         <p class="eyebrow">YOUR STORY STARTS HERE</p>
         <h2 id="intro-title">Ready to open<br><em>Samra’s story?</em></h2>
-        <p class="intro-description">Follow a six-stage storybook map, open all eight mystery boxes, find hidden keepsakes, and gather clues about Samra along the way.</p>
+        <p class="intro-description">Explore five illustrated worlds, uncover eight mansion secrets, build a scrapbook, and follow the clues to Samra’s final treasure.</p>
         <div class="avatar-picker">
           <p class="eyebrow">CHOOSE YOUR LITTLE EXPLORER</p>
           <div class="avatar-options" role="group" aria-label="Choose an avatar">
@@ -155,7 +156,7 @@
       </div>
 
       <div class="quest-progress">
-        <div class="progress-label"><span>YOUR ADVENTURE</span><span id="progress-label">0 OF 6 STAGES</span></div>
+        <div class="progress-label"><span>YOUR ADVENTURE</span><span id="progress-label">0 OF 5 LEVELS</span></div>
         <div class="progress-track" id="progress-track" role="progressbar" aria-label="Adventure progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress-fill"></span></div>
       </div>
 
@@ -163,10 +164,10 @@
 
       <section class="adventure-map" id="map-screen" aria-labelledby="map-title">
         <header class="map-heading">
-          <div><p class="eyebrow">YOUR STORYBOOK MAP</p><h2 id="map-title">Six little steps<br><em>to the secret world.</em></h2></div>
+          <div><p class="eyebrow">YOUR ILLUSTRATED WORLD MAP</p><h2 id="map-title">Five worlds. One<br><em>secret to uncover.</em></h2></div>
           <span class="map-key" aria-hidden="true">✦</span>
         </header>
-        <div class="stage-map" id="stage-map" aria-label="Six adventure stages"></div>
+        <div class="stage-map" id="stage-map" aria-label="Five adventure levels"></div>
         <section class="clue-journal" aria-labelledby="clue-journal-title">
           <div class="clue-journal-heading"><div><p class="eyebrow">YOUR POCKET JOURNAL</p><h3 id="clue-journal-title">Collected clues</h3></div><span class="clue-journal-count" id="journal-clue-count">0 CLUES</span></div>
           <div class="clue-list" id="clue-list"><p class="clue-empty">Your first little clue is waiting inside a mystery box.</p></div>
